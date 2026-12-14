@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Ichiro Tomita — AI &amp; Workflow Automation Engineer">
+  <defs>
+    <linearGradient id="bgSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050711"/>
+      <stop offset="50%" stop-color="#0b1024"/>
+      <stop offset="100%" stop-color="#140b22"/>
+    </linearGradient>
+    <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="pinkBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="tealBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="18%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="84%" cy="24%" r="40%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="neonBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(96,165,250,0.07)" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frameClip">
+      <rect width="900" height="320" rx="20"/>
+    </clipPath>
+    <path id="pipe1" d="M 218 228 C 242 228, 242 228, 266 228"/>
+    <path id="pipe2" d="M 432 228 C 456 228, 456 228, 480 228"/>
+    <path id="pipe3" d="M 646 228 C 670 228, 670 228, 694 228"/>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes neonPulse {
+      0%, 100% { opacity: 0.86; }
+      50% { opacity: 1; }
+    }
+    @keyframes dotBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.28; }
+    }
+    @keyframes scanSlide {
+      0% { transform: translateX(-260px); }
+      100% { transform: translateX(960px); }
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -24; }
+    }
+    .s1 { animation: starTwinkle 2.8s ease-in-out infinite; }
+    .s2 { animation: starTwinkle 3.9s ease-in-out 0.9s infinite; }
+    .s3 { animation: starTwinkle 4.5s ease-in-out 1.7s infinite; }
+    .neon-sign { animation: neonPulse 3.4s ease-in-out infinite; }
+    .live-dot { animation: dotBlink 1.8s ease-in-out infinite; }
+    .scan-bar { animation: scanSlide 5.2s linear infinite; }
+    .pipe-dash { stroke-dasharray: 6 6; animation: dashFlow 1.4s linear infinite; }
+  </style>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Sky + Grid + Dual Aurora -->
+    <rect width="900" height="320" fill="url(#bgSky)"/>
+    <rect width="900" height="320" fill="url(#grid)"/>
+    <rect width="900" height="320" fill="url(#glowLeft)"/>
+    <rect width="900" height="320" fill="url(#glowRight)"/>
+
+    <!-- Subtle Animated Stars -->
+    <circle cx="72" cy="48" r="1.4" fill="#93c5fd" class="s1"/>
+    <circle cx="145" cy="94" r="1.2" fill="#f9a8d4" class="s2"/>
+    <circle cx="210" cy="36" r="1.5" fill="#ffffff" class="s3"/>
+    <circle cx="705" cy="44" r="1.5" fill="#f472b6" class="s1"/>
+    <circle cx="786" cy="88" r="1.3" fill="#93c5fd" class="s2"/>
+    <circle cx="842" cy="52" r="1.6" fill="#2dd4bf" class="s3"/>
+    <circle cx="64" cy="152" r="1.1" fill="#ffffff" class="s2"/>
+    <circle cx="852" cy="146" r="1.2" fill="#f9a8d4" class="s1"/>
+
+    <!-- Top Metadata Pills -->
+    <g>
+      <rect x="28" y="20" width="218" height="26" rx="13" fill="rgba(15,23,42,0.82)" stroke="rgba(59,130,246,0.45)" stroke-width="1"/>
+      <circle cx="44" cy="33" r="4" fill="#22c55e" class="live-dot"/>
+      <text x="56" y="37" fill="#cbd5e1" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">ONLINE · SELANGOR, MY</text>
+
+      <rect x="666" y="20" width="206" height="26" rx="13" fill="rgba(15,23,42,0.82)" stroke="rgba(244,114,182,0.45)" stroke-width="1"/>
+      <text x="769" y="37" text-anchor="middle" fill="#f9a8d4" font-size="10.5" font-weight="700" letter-spacing="1.3" class="mono">ICHIRO.DEV // 2026</text>
+    </g>
+
+    <!-- Neon Sign Frame (GitSkins Neon Skyline inspired, matched to ichiro.dev Cobalt + Pink) -->
+    <g class="neon-sign">
+      <rect x="230" y="54" width="440" height="72" rx="16" fill="rgba(11,15,31,0.85)" stroke="url(#neonGrad)" stroke-width="2.2" filter="url(#neonBlur)"/>
+      <rect x="230" y="54" width="440" height="72" rx="16" fill="rgba(11,15,31,0.78)" stroke="url(#neonGrad)" stroke-width="1.6"/>
+      <text x="450" y="99" text-anchor="middle" fill="#f8fafc" font-size="36" font-weight="800" letter-spacing="5" class="sans">ICHIRO TOMITA</text>
+    </g>
+
+    <!-- Neon Sign Support Struts -->
+    <line x1="330" y1="126" x2="330" y2="140" stroke="rgba(96,165,250,0.45)" stroke-width="2"/>
+    <line x1="570" y1="126" x2="570" y2="140" stroke="rgba(244,114,182,0.45)" stroke-width="2"/>
+
+    <!-- Goal-Aligned Subtitle -->
+    <text x="450" y="156" text-anchor="middle" fill="#93c5fd" font-size="12" font-weight="700" letter-spacing="2.2" class="mono">
+      AI &amp; WORKFLOW AUTOMATION  ·  BACKEND SYSTEMS  ·  OT &amp; CYBERSECURITY
+    </text>
+    <text x="450" y="176" text-anchor="middle" fill="#94a3b8" font-size="11.5" class="sans">
+      BSc (Hons.) Computer Science, UiTM (CGPA 3.79 · ANC) · PETRONAS PESP Scholar · Ex-Bank Islam Intern
+    </text>
+
+    <!-- Animated Automation Pipeline Stage (4 Glowing Neon Billboards + Moving Data Pulses) -->
+    <g>
+      <!-- Animated Dashed Connectors -->
+      <path d="M 218 228 L 266 228" stroke="#3b82f6" stroke-width="2" class="pipe-dash" fill="none"/>
+      <path d="M 432 228 L 480 228" stroke="#f472b6" stroke-width="2" class="pipe-dash" fill="none"/>
+      <path d="M 646 228 L 694 228" stroke="#2dd4bf" stroke-width="2" class="pipe-dash" fill="none"/>
+
+      <!-- Traveling Glowing Energy Packets -->
+      <circle r="3.5" fill="#60a5fa" filter="url(#neonBlur)">
+        <animateMotion dur="1.8s" repeatCount="indefinite" path="M 218 228 L 266 228"/>
+      </circle>
+      <circle r="3.5" fill="#f472b6" filter="url(#neonBlur)">
+        <animateMotion dur="1.8s" begin="0.45s" repeatCount="indefinite" path="M 432 228 L 480 228"/>
+      </circle>
+      <circle r="3.5" fill="#2dd4bf" filter="url(#neonBlur)">
+        <animateMotion dur="1.8s" begin="0.9s" repeatCount="indefinite" path="M 646 228 L 694 228"/>
+      </circle>
+
+      <!-- Node 1: AI Agents & Skills -->
+      <rect x="46" y="198" width="172" height="60" rx="12" fill="rgba(15,23,42,0.9)" stroke="rgba(59,130,246,0.7)" stroke-width="1.4"/>
+      <text x="62" y="218" fill="#60a5fa" font-size="9.5" font-weight="700" letter-spacing="1.4" class="mono">01 // AI AGENTS</text>
+      <text x="62" y="236" fill="#ffffff" font-size="13" font-weight="700" class="sans">n8n + Hermes</text>
+      <text x="62" y="250" fill="#94a3b8" font-size="9.5" class="mono">RAG · Skills · Cron</text>
+
+      <!-- Node 2: Data & Vector Layer -->
+      <rect x="266" y="198" width="166" height="60" rx="12" fill="rgba(26,14,34,0.9)" stroke="rgba(244,114,182,0.75)" stroke-width="1.4"/>
+      <text x="282" y="218" fill="#f472b6" font-size="9.5" font-weight="700" letter-spacing="1.4" class="mono">02 // BACKEND</text>
+      <text x="282" y="236" fill="#ffffff" font-size="13" font-weight="700" class="sans">Python · Node</text>
+      <text x="282" y="250" fill="#94a3b8" font-size="9.5" class="mono">PGVector · APIs</text>
+
+      <!-- Node 3: Industrial & OT Pipelines -->
+      <rect x="480" y="198" width="166" height="60" rx="12" fill="rgba(13,26,38,0.9)" stroke="rgba(45,212,191,0.7)" stroke-width="1.4"/>
+      <text x="496" y="218" fill="#2dd4bf" font-size="9.5" font-weight="700" letter-spacing="1.4" class="mono">03 // TELEMETRY</text>
+      <text x="496" y="236" fill="#ffffff" font-size="13" font-weight="700" class="sans">Node-RED · OT</text>
+      <text x="496" y="250" fill="#94a3b8" font-size="9.5" class="mono">S7-1200 · MQTT</text>
+
+      <!-- Node 4: Security & Ops -->
+      <rect x="694" y="198" width="160" height="60" rx="12" fill="rgba(15,23,42,0.9)" stroke="rgba(148,163,184,0.55)" stroke-width="1.4"/>
+      <text x="710" y="218" fill="#a78bfa" font-size="9.5" font-weight="700" letter-spacing="1.4" class="mono">04 // SECOPS</text>
+      <text x="710" y="236" fill="#ffffff" font-size="13" font-weight="700" class="sans">Wazuh · mTLS</text>
+      <text x="710" y="250" fill="#94a3b8" font-size="9.5" class="mono">OPNsense · CI</text>
+    </g>
+
+    <!-- Bottom Horizon Bar with Animated Light Sweep -->
+    <rect x="0" y="280" width="900" height="40" fill="rgba(5,7,17,0.82)"/>
+    <line x1="0" y1="280" x2="900" y2="280" stroke="rgba(147,197,253,0.18)" stroke-width="1"/>
+    <rect x="0" y="279" width="180" height="2" fill="url(#pinkBlue)" class="scan-bar"/>
+
+    <text x="32" y="304" fill="#94a3b8" font-size="10.5" letter-spacing="1.4" class="mono">CONNECTING AI AGENTS, APIS &amp; REAL SYSTEMS</text>
+    <text x="868" y="304" text-anchor="end" fill="#60a5fa" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">11 VERIFIED REPOS · OPEN TO FULL-TIME ROLES</text>
+
+    <!-- Outer Border -->
+    <rect x="1" y="1" width="898" height="318" rx="19" fill="none" stroke="rgba(147,197,253,0.22)" stroke-width="1.5"/>
+  </g>
+</svg>

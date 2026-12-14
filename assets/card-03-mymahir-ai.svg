@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" width="440" height="148" role="img" aria-label="MyMahir IT Ticket Triage repository card">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="100%" stop-color="#090c1c"/>
+    </linearGradient>
+    <linearGradient id="bar3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes blink3 { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .led { animation: blink3 2.2s ease-in-out 0.8s infinite; }
+  </style>
+  <rect x="1" y="1" width="438" height="146" rx="16" fill="url(#bg3)" stroke="#3b82f6" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="20" y="1" width="120" height="3" rx="1.5" fill="url(#bar3)"/>
+  <circle cx="26" cy="28" r="4" fill="#60a5fa" class="led"/>
+  <text x="38" y="32" fill="#60a5fa" font-size="10" font-weight="700" letter-spacing="1.4" class="mono">03 // CLOUD AI TRIAGE</text>
+  <rect x="334" y="16" width="88" height="22" rx="11" fill="rgba(59,130,246,0.16)" stroke="rgba(96,165,250,0.45)" stroke-width="1"/>
+  <text x="378" y="30.5" text-anchor="middle" fill="#93c5fd" font-size="9" font-weight="700" class="mono">57/57 TESTS</text>
+  <text x="22" y="61" fill="#ffffff" font-size="16.5" font-weight="800" class="sans">MyMahir IT Ticket Triage</text>
+  <text x="22" y="83" fill="#94a3b8" font-size="11.5" class="sans">Serverless helpdesk on Azure Functions + Cosmos DB;</text>
+  <text x="22" y="99" fill="#94a3b8" font-size="11.5" class="sans">6-class Azure AI Language classifier &amp; fallback.</text>
+  <text x="22" y="128" fill="#93c5fd" font-size="10" font-weight="600" class="mono">Python · Azure Functions · Azure AI · Pytest</text>
+  <text x="418" y="128" text-anchor="end" fill="#60a5fa" font-size="11" font-weight="700" class="mono">↗</text>
+</svg>

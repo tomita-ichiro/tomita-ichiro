@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" width="440" height="148" role="img" aria-label="OT PLC Live Monitor Dashboard repository card">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091a24"/>
+      <stop offset="100%" stop-color="#080e1d"/>
+    </linearGradient>
+    <linearGradient id="bar4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes blink4 { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .led { animation: blink4 2.2s ease-in-out 1.1s infinite; }
+  </style>
+  <rect x="1" y="1" width="438" height="146" rx="16" fill="url(#bg4)" stroke="#38bdf8" stroke-opacity="0.52" stroke-width="1.4"/>
+  <rect x="20" y="1" width="120" height="3" rx="1.5" fill="url(#bar4)"/>
+  <circle cx="26" cy="28" r="4" fill="#38bdf8" class="led"/>
+  <text x="38" y="32" fill="#38bdf8" font-size="10" font-weight="700" letter-spacing="1.4" class="mono">04 // OT TELEMETRY HMI</text>
+  <rect x="330" y="16" width="92" height="22" rx="11" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.5)" stroke-width="1"/>
+  <text x="376" y="30.5" text-anchor="middle" fill="#99f6e4" font-size="9" font-weight="700" class="mono">LIVE DEMO</text>
+  <text x="22" y="61" fill="#ffffff" font-size="16.5" font-weight="800" class="sans">OT PLC Live Monitor Dashboard</text>
+  <text x="22" y="83" fill="#94a3b8" font-size="11.5" class="sans">Read-only Siemens S7-1200 HMI &amp; Node-RED bridge</text>
+  <text x="22" y="99" fill="#94a3b8" font-size="11.5" class="sans">with live conveyor animation &amp; stale-feed detection.</text>
+  <text x="22" y="128" fill="#7dd3fc" font-size="10" font-weight="600" class="mono">Siemens S7-1200 · Node-RED · WebSockets · MQTT</text>
+  <text x="418" y="128" text-anchor="end" fill="#38bdf8" font-size="11" font-weight="700" class="mono">↗</text>
+</svg>

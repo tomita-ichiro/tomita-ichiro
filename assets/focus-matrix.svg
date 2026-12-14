@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="900" height="176" role="img" aria-label="Core Engineering Focus Pillars">
+  <defs>
+    <linearGradient id="p1Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#170d26"/>
+      <stop offset="100%" stop-color="#0b132b"/>
+    </linearGradient>
+    <linearGradient id="p2Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c152e"/>
+      <stop offset="100%" stop-color="#070c1b"/>
+    </linearGradient>
+    <linearGradient id="p3Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091c22"/>
+      <stop offset="100%" stop-color="#070d1a"/>
+    </linearGradient>
+    <linearGradient id="accentPink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .pdot1 { animation: pulseDot 2.1s ease-in-out infinite; }
+    .pdot2 { animation: pulseDot 2.1s ease-in-out 0.7s infinite; }
+    .pdot3 { animation: pulseDot 2.1s ease-in-out 1.4s infinite; }
+  </style>
+
+  <!-- Pillar 1: Primary Focus — AI & Workflow Automation -->
+  <g>
+    <rect x="2" y="6" width="286" height="164" rx="16" fill="url(#p1Grad)" stroke="#ec4899" stroke-opacity="0.65" stroke-width="1.5"/>
+    <rect x="22" y="6" width="130" height="3" rx="1.5" fill="url(#accentPink)"/>
+    <circle cx="24" cy="30" r="4" fill="#f472b6" class="pdot1"/>
+    <text x="36" y="34" fill="#f472b6" font-size="10" font-weight="700" letter-spacing="1.4" class="mono">01 // PRIMARY FOCUS</text>
+    <text x="20" y="62" fill="#ffffff" font-size="16" font-weight="800" class="sans">AI &amp; Workflow Automation</text>
+    <text x="20" y="84" fill="#cbd5e1" font-size="11.5" class="sans">Building autonomous agents, RAG</text>
+    <text x="20" y="101" fill="#cbd5e1" font-size="11.5" class="sans">pipelines, and scheduled workflows</text>
+    <text x="20" y="118" fill="#cbd5e1" font-size="11.5" class="sans">that eliminate repetitive manual ops.</text>
+    <rect x="20" y="135" width="250" height="22" rx="6" fill="rgba(236,72,153,0.12)" stroke="rgba(244,114,182,0.35)" stroke-width="1"/>
+    <text x="145" y="150" text-anchor="middle" fill="#f9a8d4" font-size="9.5" font-weight="600" class="mono">n8n · Hermes · PGVector · Power Automate</text>
+  </g>
+
+  <!-- Pillar 2: Backend & Systems -->
+  <g>
+    <rect x="307" y="6" width="286" height="164" rx="16" fill="url(#p2Grad)" stroke="#3b82f6" stroke-opacity="0.58" stroke-width="1.5"/>
+    <circle cx="329" cy="30" r="4" fill="#60a5fa" class="pdot2"/>
+    <text x="341" y="34" fill="#60a5fa" font-size="10" font-weight="700" letter-spacing="1.4" class="mono">02 // ENGINEERING CORE</text>
+    <text x="325" y="62" fill="#ffffff" font-size="16" font-weight="800" class="sans">Backend &amp; Integrations</text>
+    <text x="325" y="84" fill="#cbd5e1" font-size="11.5" class="sans">Connecting APIs, relational/vector</text>
+    <text x="325" y="101" fill="#cbd5e1" font-size="11.5" class="sans">databases, and clean web/mobile apps</text>
+    <text x="325" y="118" fill="#cbd5e1" font-size="11.5" class="sans">backed by automated CI test suites.</text>
+    <rect x="325" y="135" width="250" height="22" rx="6" fill="rgba(59,130,246,0.12)" stroke="rgba(96,165,250,0.35)" stroke-width="1"/>
+    <text x="450" y="150" text-anchor="middle" fill="#93c5fd" font-size="9.5" font-weight="600" class="mono">Python · TypeScript · Node · SQL · Flutter</text>
+  </g>
+
+  <!-- Pillar 3: OT & Cybersecurity Automation -->
+  <g>
+    <rect x="612" y="6" width="286" height="164" rx="16" fill="url(#p3Grad)" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="634" cy="30" r="4" fill="#2dd4bf" class="pdot3"/>
+    <text x="646" y="34" fill="#2dd4bf" font-size="10" font-weight="700" letter-spacing="1.4" class="mono">03 // INDUSTRIAL &amp; SECOPS</text>
+    <text x="630" y="62" fill="#ffffff" font-size="16" font-weight="800" class="sans">OT &amp; Cybersecurity Labs</text>
+    <text x="630" y="84" fill="#cbd5e1" font-size="11.5" class="sans">Hardening industrial MQTT/PLC links</text>
+    <text x="630" y="101" fill="#cbd5e1" font-size="11.5" class="sans">and pairing SIEM monitoring with</text>
+    <text x="630" y="118" fill="#cbd5e1" font-size="11.5" class="sans">automated log triage &amp; reporting.</text>
+    <rect x="630" y="135" width="250" height="22" rx="6" fill="rgba(45,212,191,0.12)" stroke="rgba(45,212,191,0.35)" stroke-width="1"/>
+    <text x="755" y="150" text-anchor="middle" fill="#99f6e4" font-size="9.5" font-weight="600" class="mono">Wazuh · mTLS · Node-RED · S7-1200</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" width="440" height="148" role="img" aria-label="Smart Factory AI Assistant repository card">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#170d25"/>
+      <stop offset="100%" stop-color="#091022"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes blink1 { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .led { animation: blink1 2.2s ease-in-out infinite; }
+  </style>
+  <rect x="1" y="1" width="438" height="146" rx="16" fill="url(#bg1)" stroke="#ec4899" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="20" y="1" width="120" height="3" rx="1.5" fill="url(#bar1)"/>
+  <circle cx="26" cy="28" r="4" fill="#f472b6" class="led"/>
+  <text x="38" y="32" fill="#f472b6" font-size="10" font-weight="700" letter-spacing="1.4" class="mono">01 // AI &amp; N8N RAG</text>
+  <rect x="334" y="16" width="88" height="22" rx="11" fill="rgba(34,197,94,0.14)" stroke="rgba(134,239,172,0.45)" stroke-width="1"/>
+  <text x="378" y="30.5" text-anchor="middle" fill="#86efac" font-size="9" font-weight="700" class="mono">CI PASSING</text>
+  <text x="22" y="61" fill="#ffffff" font-size="16.5" font-weight="800" class="sans">Smart Factory AI Assistant</text>
+  <text x="22" y="83" fill="#94a3b8" font-size="11.5" class="sans">34-node n8n AI Agent unifying PostgreSQL SQL,</text>
+  <text x="22" y="99" fill="#94a3b8" font-size="11.5" class="sans">1536d PGVector SOP RAG &amp; Telegram/Docs reports.</text>
+  <text x="22" y="128" fill="#93c5fd" font-size="10" font-weight="600" class="mono">n8n · PostgreSQL · PGVector · OpenAI · Telegram</text>
+  <text x="418" y="128" text-anchor="end" fill="#f472b6" font-size="11" font-weight="700" class="mono">↗</text>
+</svg>
