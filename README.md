@@ -66,7 +66,7 @@
 
 **Live Interactive Demos:** [ichiro.dev](https://ichiro.dev) · [Hermes Job Scout Dashboard](https://tomita-ichiro.github.io/hermes-job-scout-agent/) · [OT PLC Live Monitor](https://tomita-ichiro.github.io/ot-plc-live-monitor-dashboard/) · [Interactive Study Guides](https://tomita-ichiro.github.io/interactive-study-guides/)
 
-**More Verified Repositories:** [AttendWise FYP (Android + PHP/MySQL Dynamic QR)](https://github.com/tomita-ichiro/attendwise-fyp) · [Real-Time Hand Gesture Recognition (OpenCV + MediaPipe)](https://github.com/tomita-ichiro/real-time-hand-gesture-recognition) · [Interactive Study Guides Hub (React + Vite)](https://github.com/tomita-ichiro/interactive-study-guides)
+**More Verified Repositories:** [AI-SAMS Face Recognition Attendance (PHP PDO + OpenCV YuNet/SFace)](https://github.com/tomita-ichiro/Student-Attendance-Management-System) · [AttendWise FYP (Android + PHP/MySQL Dynamic QR)](https://github.com/tomita-ichiro/attendwise-fyp) · [Real-Time Hand Gesture Recognition (OpenCV + MediaPipe)](https://github.com/tomita-ichiro/real-time-hand-gesture-recognition) · [Friend Birthday & WhatsApp Manager (Android + MPAndroidChart)](https://github.com/tomita-ichiro/friend-birthday-whatsapp-android) · [Senior Care Coordination System (Java EE Servlets + JSP)](https://github.com/tomita-ichiro/SeniorCareCoordinationSystems) · [Interactive Study Guides Hub (React + Vite)](https://github.com/tomita-ichiro/interactive-study-guides)
 
 ---
 

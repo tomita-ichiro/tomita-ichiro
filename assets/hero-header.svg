@@ -170,7 +170,7 @@
     <rect x="0" y="279" width="180" height="2" fill="url(#pinkBlue)" class="scan-bar"/>
 
     <text x="32" y="304" fill="#94a3b8" font-size="10.5" letter-spacing="1.4" class="mono">CONNECTING AI AGENTS, APIS &amp; REAL SYSTEMS</text>
-    <text x="868" y="304" text-anchor="end" fill="#60a5fa" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">11 VERIFIED REPOS · OPEN TO FULL-TIME ROLES</text>
+    <text x="868" y="304" text-anchor="end" fill="#60a5fa" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">14 VERIFIED REPOS · OPEN TO FULL-TIME ROLES</text>
 
     <!-- Outer Border -->
     <rect x="1" y="1" width="898" height="318" rx="19" fill="none" stroke="rgba(147,197,253,0.22)" stroke-width="1.5"/>
