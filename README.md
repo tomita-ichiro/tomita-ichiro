@@ -56,17 +56,17 @@
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/tomita-ichiro/ichiro.dev">
-        <img src="./assets/card-06-ichiro-dev.svg" alt="ichiro.dev Source Showcase" width="100%" />
+      <a href="https://github.com/tomita-ichiro/operation-sentinel-cell">
+        <img src="./assets/card-06-sentinel-cell.svg" alt="Operation Sentinel Cell+ — OT AI SOC & 3D Digital Twin" width="100%" />
       </a>
     </td>
   </tr>
 </table>
 </div>
 
-**Live Interactive Demos:** [ichiro.dev](https://ichiro.dev) · [Hermes Job Scout Dashboard](https://tomita-ichiro.github.io/hermes-job-scout-agent/) · [OT PLC Live Monitor](https://tomita-ichiro.github.io/ot-plc-live-monitor-dashboard/) · [Interactive Study Guides](https://tomita-ichiro.github.io/interactive-study-guides/)
+**Live Interactive Demos:** [ichiro.dev](https://ichiro.dev) · [Operation Sentinel Cell+ 3D Twin](https://tomita-ichiro.github.io/operation-sentinel-cell/) · [Hermes Job Scout Dashboard](https://tomita-ichiro.github.io/hermes-job-scout-agent/) · [OT PLC Live Monitor](https://tomita-ichiro.github.io/ot-plc-live-monitor-dashboard/) · [Interactive Study Guides](https://tomita-ichiro.github.io/interactive-study-guides/)
 
-**More Verified Repositories:** [AI-SAMS Face Recognition Attendance (PHP PDO + OpenCV YuNet/SFace)](https://github.com/tomita-ichiro/Student-Attendance-Management-System) · [AttendWise FYP (Android + PHP/MySQL Dynamic QR)](https://github.com/tomita-ichiro/attendwise-fyp) · [Real-Time Hand Gesture Recognition (OpenCV + MediaPipe)](https://github.com/tomita-ichiro/real-time-hand-gesture-recognition) · [Friend Birthday & WhatsApp Manager (Android + MPAndroidChart)](https://github.com/tomita-ichiro/friend-birthday-whatsapp-android) · [Senior Care Coordination System (Java EE Servlets + JSP)](https://github.com/tomita-ichiro/SeniorCareCoordinationSystems) · [Interactive Study Guides Hub (React + Vite)](https://github.com/tomita-ichiro/interactive-study-guides)
+**More Verified Repositories:** [ichiro.dev Source Showcase (React 19 + Three.js R3F + Cloudflare Workers)](https://github.com/tomita-ichiro/ichiro.dev) · [AI-SAMS Face Recognition Attendance (PHP PDO + OpenCV YuNet/SFace)](https://github.com/tomita-ichiro/Student-Attendance-Management-System) · [AttendWise FYP (Android + PHP/MySQL Dynamic QR)](https://github.com/tomita-ichiro/attendwise-fyp) · [Real-Time Hand Gesture Recognition (OpenCV + MediaPipe)](https://github.com/tomita-ichiro/real-time-hand-gesture-recognition) · [Friend Birthday & WhatsApp Manager (Android + MPAndroidChart)](https://github.com/tomita-ichiro/friend-birthday-whatsapp-android) · [Senior Care Coordination System (Java EE Servlets + JSP)](https://github.com/tomita-ichiro/SeniorCareCoordinationSystems) · [Interactive Study Guides Hub (React + Vite)](https://github.com/tomita-ichiro/interactive-study-guides)
 
 ---
 
