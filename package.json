@@ -1,0 +1,14 @@
+{
+  "name": "tomita-ichiro-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/bricolage-grotesque": "^6.0.3",
+    "@fontsource/jetbrains-mono": "^6.0.3",
+    "opentype.js": "^2.0.2",
+    "wawoff2": "^2.0.1"
+  }
+}

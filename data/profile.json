@@ -1,0 +1,161 @@
+{
+  "name": {
+    "first": "Ichiro",
+    "last": "Tomita"
+  },
+  "tagline": [
+    "AI workflow automation, backend systems",
+    "& hardened OT security."
+  ],
+  "footerLeft": "SELANGOR, MALAYSIA  ·  AVAILABLE NOW",
+  "footerRight": "ICHIRO.DEV  ·  2027",
+  "highlights": {
+    "repos": {
+      "label": "VERIFIED PUBLIC REPOS",
+      "value": "15",
+      "caption": "CI-verified repos & 5 live interactive demos",
+      "segments": [
+        { "label": "AI & Automation", "count": 5, "color": "cobalt" },
+        { "label": "OT & Security", "count": 3, "color": "ember" },
+        { "label": "Full-Stack & Web", "count": 7, "color": "obsidian" }
+      ]
+    },
+    "cgpa": {
+      "label": "BSC (HONS.) CS · UITM",
+      "value": "3.79",
+      "caption": "First Class · 2× ANC",
+      "sub": "PETRONAS PESP SCHOLAR"
+    },
+    "internships": {
+      "label": "INDUSTRY INTERNSHIPS",
+      "value": "12 mo",
+      "sub": "BANK ISLAM · SAE MALAYSIA"
+    },
+    "capstone": {
+      "label": "OT AI SOC CAPSTONE",
+      "value": "101",
+      "sub": "N8N NODES · ZERO ACTUATION"
+    },
+    "languages": {
+      "label": "SPOKEN LANGUAGES",
+      "value": "3",
+      "sub": "MALAY · ENGLISH · JAPANESE"
+    },
+    "focusBar": {
+      "label": "ENGINEERING FOCUS",
+      "rightLabel": "AI  ·  Backend  ·  OT Security",
+      "segments": [
+        { "label": "AI & Workflow Automation", "pct": 45, "color": "cobalt" },
+        { "label": "Backend & APIs", "pct": 30, "color": "ember" },
+        { "label": "OT & Cybersecurity", "pct": 25, "color": "paper" }
+      ],
+      "pillLabel": "OPEN TO FULL-TIME",
+      "pillValue": "AI Automation  ·  Backend  ·  SecOps"
+    }
+  },
+  "projects": [
+    {
+      "file": "proj-01-sentinel-cell.svg",
+      "title": "Operation Sentinel Cell+",
+      "badge": "LIVE 3D DEMO",
+      "badgeTone": "whiteOnCobalt",
+      "surface": "cobalt",
+      "description": "6-workflow n8n OT AI SOC with local RAG, Wazuh SIEM rules, Aedes mTLS :8883, and Three.js 3D Digital Twin.",
+      "tags": "n8n · Wazuh · mTLS · Three.js · S7-1200",
+      "url": "https://github.com/tomita-ichiro/operation-sentinel-cell"
+    },
+    {
+      "file": "proj-02-smart-factory.svg",
+      "title": "Smart Factory AI Assistant",
+      "badge": "34 NODES · CI",
+      "badgeTone": "cobalt",
+      "surface": "obsidian",
+      "description": "End-to-end n8n pipeline unifying PostgreSQL upserts, 1536d PGVector SOP RAG, Telegram Q&A, and Google Docs reports.",
+      "tags": "n8n · PostgreSQL · PGVector · OpenAI",
+      "url": "https://github.com/tomita-ichiro/smart-factory-ai-assistant-n8n"
+    },
+    {
+      "file": "proj-03-hermes-scout.svg",
+      "title": "Hermes Job Scout Agent",
+      "badge": "LIVE DEMO · 8/8 CI",
+      "badgeTone": "ember",
+      "surface": "obsidian",
+      "description": "Autonomous 13-step agent skill, weekday Telegram cron digest, live Apply-page checks, and offline HTML tracker.",
+      "tags": "Hermes Skills · Cron · Node.js · Telegram",
+      "url": "https://github.com/tomita-ichiro/hermes-job-scout-agent"
+    },
+    {
+      "file": "proj-04-mqtt-mtls.svg",
+      "title": "OT MQTT mTLS Security Lab",
+      "badge": "8/8 TESTS",
+      "badgeTone": "ember",
+      "surface": "paper",
+      "description": "Hardened Aedes MQTT broker enforcing TLS 1.2+ :8883, X.509 CN + bcrypt 2FA, topic ACLs, and parameterized MariaDB.",
+      "tags": "Node.js · Aedes mTLS · OpenSSL · MariaDB",
+      "url": "https://github.com/tomita-ichiro/ot-mqtt-tls-security-lab"
+    },
+    {
+      "file": "proj-05-mymahir-triage.svg",
+      "title": "MyMahir AI Ticket Triage",
+      "badge": "57/57 PYTEST",
+      "badgeTone": "cobalt",
+      "surface": "paper",
+      "description": "Serverless Python Azure Functions helpdesk with Azure AI Language 6-category routing and deterministic fallback.",
+      "tags": "Python · Azure AI · Cosmos DB · pytest",
+      "url": "https://github.com/tomita-ichiro/mymahir-it-ticket-triage"
+    },
+    {
+      "file": "proj-06-ichiro-dev.svg",
+      "title": "ichiro.dev 3D Portfolio",
+      "badge": "LIVE · EDGE CI",
+      "badgeTone": "paper",
+      "surface": "obsidian",
+      "description": "Interactive React 19 portfolio with Verlet-physics Three.js lanyard, SVG topology explorer, and Cloudflare Workers.",
+      "tags": "React 19 · TypeScript · Three.js · Workers",
+      "url": "https://github.com/tomita-ichiro/ichiro.dev"
+    }
+  ],
+  "journey": {
+    "title": "Track Record",
+    "subtitle": "EXPERIENCE · TRAINING · EDUCATION",
+    "footerLeft": "GITHUB.COM/TOMITA-ICHIRO",
+    "footerRight": "MALAY (NATIVE) · ENGLISH (FLUENT) · JAPANESE (CONVERSATIONAL)",
+    "rows": [
+      {
+        "year": "2026",
+        "org": "SHRDC (MARA EEP)",
+        "pill": "COMPLETED",
+        "pillColor": "cobalt",
+        "detail": "OT CYBERSECURITY & GENAI · OCT–DEC 2026"
+      },
+      {
+        "year": "2026",
+        "org": "Bank Islam Malaysia",
+        "pill": "6 MOS",
+        "pillColor": "ember",
+        "detail": "SOFTWARE DEV INTERN · APR–SEP 2026"
+      },
+      {
+        "year": "2026",
+        "org": "UiTM Shah Alam",
+        "pill": "3.79 · ANC",
+        "pillColor": "obsidian",
+        "detail": "BSC (HONS.) CS · PETRONAS PESP SCHOLAR"
+      },
+      {
+        "year": "2023",
+        "org": "SAE Malaysia",
+        "pill": "6 MOS",
+        "pillColor": "ember",
+        "detail": "IT INTERN (SCADA / WEB) · SEP 2022–FEB 2023"
+      },
+      {
+        "year": "2023",
+        "org": "UiTM Tapah",
+        "pill": "3.80 · ANC",
+        "pillColor": "obsidian",
+        "detail": "DIPLOMA IN CS · OCT 2020–MAR 2023"
+      }
+    ]
+  }
+}
