@@ -76,8 +76,8 @@ I build systems right in the middle where **AI agents, workflow automation, APIs
 
 - **Education:** BSc (Hons.) Computer Science (`CGPA 3.79`, *Anugerah Naib Canselor*) & Diploma in Computer Science (`CGPA 3.80`, *Anugerah Naib Canselor*) — Universiti Teknologi MARA (UiTM)
 - **Scholarship:** **PETRONAS** Education Sponsorship Programme (**PESP**) Scholar
-- **Experience:** Former Software Development Intern at **Bank Islam Malaysia Berhad** (internal Flutter/BLoC modules, REST API integration, Microsoft Power Automate workflow automation) & **SAE Malaysia**
-- **Hands-On Training:** MARA-funded Generative AI & OT Cybersecurity programme at **SHRDC** (`n8n`, `Hermes Agent`, `PGVector RAG`, `Node-RED`, `Siemens S7-1200`, `mTLS MQTT`, `OPNsense`, `Wazuh SIEM`)
+- **Experience:** Former Software Development Intern at **Bank Islam Malaysia Berhad** (internal Flutter/BLoC modules, REST API integration, Microsoft Power Automate workflows) & **SAE Malaysia** (industrial dashboards & LAN/WAN)
+- **Hands-On Training (Completed Dec 2026):** MARA-funded Cybersecurity & Network Analytics for Industry 4.0 programme at **SHRDC** (`n8n`, `Hermes Agent`, `PGVector RAG`, `Node-RED`, `Siemens S7-1200`, `mTLS MQTT`, `OPNsense`, `Wazuh SIEM`)
 - **Languages:** Malay (Native) · English (Fluent) · Japanese (Conversational)
 
 | Domain | Technologies |
